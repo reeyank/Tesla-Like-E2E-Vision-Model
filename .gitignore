@@ -1,0 +1,21 @@
+# secrets / machine-specific
+.env
+*.key
+cloud/spend_ledger.csv
+cloud/current_host
+
+# environments + caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# large or license-restricted artifacts (Waymo data and anything derived from it)
+/data/
+/checkpoints/
+/outputs/
+tinyvla/data/
+tinyvla/checkpoints/
+*.pt
+*.npz
+*.tar.gz

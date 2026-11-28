@@ -1,0 +1,17 @@
+[project]
+name = "tesla-like-e2e-vision-model"
+version = "0.1.0"
+description = "Camera-only end-to-end driving model (8 cameras -> BEV -> memory -> planner) trained on the Waymo Open Dataset"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.3",
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "torchvision>=0.29.2",
+    "protobuf>=4.25",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+]

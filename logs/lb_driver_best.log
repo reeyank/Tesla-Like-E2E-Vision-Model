@@ -1,0 +1,1 @@
+ckpt/driver_best.pt: ADE 1.64 m | FDE 4.39 m | minADE 0.74 m | RFS 7.78 (479 rated) | 21793 moments | leaderboard ADE@3s 1.24 m, ADE@5s 2.82 m

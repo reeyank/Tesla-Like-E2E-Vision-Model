@@ -1,0 +1,33 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W1127 03:45:05.200069375 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+device cuda:0 x 4 | train 83508 moments from 2037 drives | val 2734 moments (60 rated) | batch 32 x 4 = 128
+parameters: 7.6M trained, 2.3M frozen
+ep 1 step 100/1956 | loss 3.684 (path 0.33 m, pick 1.68) | 153.3 moments/s | 1.4 min, eta 25.8 min (~$3.61 total at $7.96/h)
+ep 1 step 200/1956 | loss 3.705 (path 0.35 m, pick 1.68) | 200.3 moments/s | 2.1 min, eta 18.7 min (~$2.76 total at $7.96/h)
+ep 1 step 300/1956 | loss 3.715 (path 0.37 m, pick 1.67) | 222.7 moments/s | 2.9 min, eta 15.9 min (~$2.49 total at $7.96/h)
+ep 1 step 400/1956 | loss 3.778 (path 0.38 m, pick 1.70) | 236.8 moments/s | 3.6 min, eta 14.0 min (~$2.34 total at $7.96/h)
+ep 1 step 500/1956 | loss 3.751 (path 0.36 m, pick 1.69) | 245.5 moments/s | 4.3 min, eta 12.7 min (~$2.25 total at $7.96/h)
+ep 1 step 600/1956 | loss 3.688 (path 0.36 m, pick 1.66) | 258.8 moments/s | 4.9 min, eta 11.2 min (~$2.14 total at $7.96/h)
+== epoch 1 step 652 | val: ADE 1.67 m | FDE 4.47 m | minADE 0.70 m | RFS 7.94 (60 rated) | 2734 moments
+ep 2 step 700/1956 | loss 3.745 (path 0.36 m, pick 1.69) | 252.0 moments/s | 5.9 min, eta 10.6 min (~$2.20 total at $7.96/h)
+ep 2 step 800/1956 | loss 3.690 (path 0.35 m, pick 1.67) | 266.6 moments/s | 6.4 min, eta 9.3 min (~$2.08 total at $7.96/h)
+ep 2 step 900/1956 | loss 3.710 (path 0.36 m, pick 1.68) | 279.3 moments/s | 6.9 min, eta 8.1 min (~$1.98 total at $7.96/h)
+ep 2 step 1000/1956 | loss 3.709 (path 0.35 m, pick 1.68) | 290.4 moments/s | 7.3 min, eta 7.0 min (~$1.91 total at $7.96/h)
+ep 2 step 1100/1956 | loss 3.696 (path 0.34 m, pick 1.68) | 299.9 moments/s | 7.8 min, eta 6.1 min (~$1.85 total at $7.96/h)
+ep 2 step 1200/1956 | loss 3.674 (path 0.35 m, pick 1.66) | 308.6 moments/s | 8.3 min, eta 5.2 min (~$1.79 total at $7.96/h)
+ep 2 step 1300/1956 | loss 3.691 (path 0.34 m, pick 1.68) | 318.8 moments/s | 8.7 min, eta 4.4 min (~$1.74 total at $7.96/h)
+== epoch 2 step 1304 | val: ADE 1.60 m | FDE 4.46 m | minADE 0.63 m | RFS 8.13 (60 rated) | 2734 moments
+ep 3 step 1400/1956 | loss 3.661 (path 0.34 m, pick 1.66) | 308.5 moments/s | 9.7 min, eta 3.8 min (~$1.79 total at $7.96/h)
+ep 3 step 1500/1956 | loss 3.635 (path 0.33 m, pick 1.65) | 315.1 moments/s | 10.2 min, eta 3.1 min (~$1.76 total at $7.96/h)
+ep 3 step 1600/1956 | loss 3.654 (path 0.33 m, pick 1.66) | 321.2 moments/s | 10.6 min, eta 2.4 min (~$1.72 total at $7.96/h)
+ep 3 step 1700/1956 | loss 3.673 (path 0.33 m, pick 1.67) | 326.7 moments/s | 11.1 min, eta 1.7 min (~$1.69 total at $7.96/h)
+ep 3 step 1800/1956 | loss 3.629 (path 0.32 m, pick 1.66) | 331.8 moments/s | 11.6 min, eta 1.0 min (~$1.67 total at $7.96/h)
+ep 3 step 1900/1956 | loss 3.643 (path 0.33 m, pick 1.66) | 337.2 moments/s | 12.0 min, eta 0.4 min (~$1.64 total at $7.96/h)
+ep 3 step 1956/1956 | loss 3.658 (path 0.33 m, pick 1.67) | 340.7 moments/s | 12.2 min, eta 0.0 min (~$1.62 total at $7.96/h)
+== epoch 3 step 1956 | val: ADE 1.53 m | FDE 4.31 m | minADE 0.63 m | RFS 8.08 (60 rated) | 2734 moments
+DONE in 12.6 min -> ckpt/driver_ft.pt

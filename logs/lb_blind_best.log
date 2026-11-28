@@ -1,0 +1,1 @@
+ckpt/blind_best.pt: ADE 1.64 m | FDE 4.72 m | minADE 0.70 m | RFS 7.46 (479 rated) | 21793 moments | leaderboard ADE@3s 1.32 m, ADE@5s 3.11 m

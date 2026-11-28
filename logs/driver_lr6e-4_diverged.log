@@ -1,0 +1,89 @@
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W1127 02:19:28.676879532 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+device cuda:0 x 4 | train 83508 moments from 2037 drives | val 2734 moments (60 rated) | batch 32 x 4 = 128
+parameters: 7.3M trained, 2.6M frozen
+ep 1 step 100/13040 | loss 8.696 (path 5.11 m, pick 1.79) | 179.3 moments/s | 1.2 min, eta 154.0 min (~$20.58 total at $7.96/h)
+ep 1 step 200/13040 | loss 6.067 (path 2.60 m, pick 1.73) | 257.4 moments/s | 1.7 min, eta 106.4 min (~$14.34 total at $7.96/h)
+ep 1 step 300/13040 | loss 5.310 (path 1.89 m, pick 1.71) | 300.8 moments/s | 2.1 min, eta 90.3 min (~$12.27 total at $7.96/h)
+ep 1 step 400/13040 | loss 5.019 (path 1.56 m, pick 1.73) | 328.9 moments/s | 2.6 min, eta 82.0 min (~$11.22 total at $7.96/h)
+ep 1 step 500/13040 | loss 4.837 (path 1.45 m, pick 1.69) | 348.7 moments/s | 3.1 min, eta 76.7 min (~$10.58 total at $7.96/h)
+ep 1 step 600/13040 | loss 4.556 (path 1.26 m, pick 1.65) | 366.1 moments/s | 3.5 min, eta 72.5 min (~$10.08 total at $7.96/h)
+== epoch 1 step 652 | val: ADE 4.10 m | FDE 8.85 m | minADE 1.33 m | RFS 6.56 (60 rated) | 2734 moments
+ep 2 step 700/13040 | loss 4.386 (path 0.99 m, pick 1.70) | 334.9 moments/s | 4.5 min, eta 78.6 min (~$11.02 total at $7.96/h)
+ep 2 step 800/13040 | loss 4.411 (path 0.91 m, pick 1.75) | 346.6 moments/s | 4.9 min, eta 75.3 min (~$10.65 total at $7.96/h)
+ep 2 step 900/13040 | loss 4.363 (path 0.87 m, pick 1.75) | 356.4 moments/s | 5.4 min, eta 72.7 min (~$10.36 total at $7.96/h)
+ep 2 step 1000/13040 | loss 4.337 (path 0.85 m, pick 1.74) | 364.3 moments/s | 5.9 min, eta 70.5 min (~$10.13 total at $7.96/h)
+ep 2 step 1100/13040 | loss 4.289 (path 0.81 m, pick 1.74) | 371.0 moments/s | 6.3 min, eta 68.7 min (~$9.95 total at $7.96/h)
+ep 2 step 1200/13040 | loss 4.233 (path 0.81 m, pick 1.71) | 376.9 moments/s | 6.8 min, eta 67.0 min (~$9.79 total at $7.96/h)
+ep 2 step 1300/13040 | loss 4.170 (path 0.75 m, pick 1.71) | 385.4 moments/s | 7.2 min, eta 65.0 min (~$9.58 total at $7.96/h)
+== epoch 2 step 1304 | val: ADE 2.55 m | FDE 5.96 m | minADE 1.05 m | RFS 7.54 (60 rated) | 2734 moments
+ep 3 step 1400/13040 | loss 4.202 (path 0.84 m, pick 1.68) | 365.7 moments/s | 8.2 min, eta 67.9 min (~$10.09 total at $7.96/h)
+ep 3 step 1500/13040 | loss 4.280 (path 0.84 m, pick 1.72) | 370.5 moments/s | 8.6 min, eta 66.4 min (~$9.96 total at $7.96/h)
+ep 3 step 1600/13040 | loss 4.451 (path 1.15 m, pick 1.65) | 374.9 moments/s | 9.1 min, eta 65.1 min (~$9.84 total at $7.96/h)
+ep 3 step 1700/13040 | loss 4.732 (path 1.27 m, pick 1.73) | 379.0 moments/s | 9.6 min, eta 63.8 min (~$9.74 total at $7.96/h)
+ep 3 step 1800/13040 | loss 5.095 (path 1.80 m, pick 1.65) | 382.5 moments/s | 10.0 min, eta 62.7 min (~$9.65 total at $7.96/h)
+ep 3 step 1900/13040 | loss 6.221 (path 2.63 m, pick 1.80) | 386.8 moments/s | 10.5 min, eta 61.4 min (~$9.54 total at $7.96/h)
+== epoch 3 step 1956 | val: ADE 9.44 m | FDE 18.66 m | minADE 6.67 m | RFS 4.30 (60 rated) | 2734 moments
+W1127 02:30:43.552000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py:739] Received 1 death signal, shutting down workers
+W1127 02:30:43.553000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39272 closing signal SIGHUP
+W1127 02:30:43.554000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39273 closing signal SIGHUP
+W1127 02:30:43.555000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39274 closing signal SIGHUP
+W1127 02:30:43.555000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39275 closing signal SIGHUP
+W1127 02:30:46.782000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39272 closing signal SIGTERM
+W1127 02:30:46.783000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39273 closing signal SIGTERM
+W1127 02:30:46.783000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39274 closing signal SIGTERM
+W1127 02:30:46.784000 39194 env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 39275 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 39194 got signal: 1
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/run.py", line 994, in <module>
+    main()
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/run.py", line 990, in main
+    run(args)
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 740, in run
+    self._shutdown(e.sigval)
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 416, in _shutdown
+    self._pcontext.close(death_sig)
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 661, in close
+    self._close(death_sig=death_sig, timeout=timeout)
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 1024, in _close
+    handler.proc.wait(time_to_wait)
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2047, in _wait
+    time.sleep(delay)
+  File "/home/ubuntu/env/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 39194 got signal: 15
